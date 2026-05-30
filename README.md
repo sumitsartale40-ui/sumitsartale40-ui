@@ -193,15 +193,15 @@
 </a>
 
 <a href="" target="_blank">
-<img src="./twitter.png" width=50 height=50 alt="kiran__a__n" style="margin-bottom: 5px;" />
+<img src="./twitter.png" width=50 height=50 alt="" style="margin-bottom: 5px;" />
 </a>
 
-<a href="https://www.instagram.com/kiran_a_n" target="_blank">
-<img src="./instagram.png" width=50 height=50 alt="kiran_a_n" style="margin-bottom: 5px;" />
+<a href="" target="_blank">
+<img src="./instagram.png" width=50 height=50 alt="" style="margin-bottom: 5px;" />
 </a>
 
-<a href="https://www.github.com/Kiran1689" target="_blank">
-<img src="./github.png" width=50 height=50 alt="Kiran1689" style="margin-bottom: 5px;" />
+<a href="https://github.com/sumitsartale40-ui?tab=repositories" target="_blank">
+<img src="./github.png" width=50 height=50 alt="" style="margin-bottom: 5px;" />
 </a>
 
 <a href="https://www.linkedin.com/in/kiran-a-n/" target="_blank">
